@@ -1,6 +1,6 @@
 # k-opt-packing
 
-K1671 · 装箱规划 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1671 · 装箱规划 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 一维首次适应递减（FFD）装箱规划器，拒绝超出箱容量的物品并保证总负载守恒与每个箱不超载。
 
@@ -11,7 +11,7 @@ K1671 · 装箱规划 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import opt_packing;`：
 
 ```sh
-k add kense-labs/k-opt-packing --version "^0.1.0"
+k add kense-labs/k-opt-packing --version "^0.1.1"
 k lock
 k audit
 ```
