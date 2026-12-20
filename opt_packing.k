@@ -1,7 +1,7 @@
 namespace opt_packing;
 
 import std;
-import .internal.core;
+import .internal.opt_packing_core;
 
 struct PackResult {
     ok:         bool    = false,
@@ -31,7 +31,7 @@ fn pack(items: const i64[:], cap: i64) -> PackResult {
         sorted[i] = items[i];
         total += items[i];
     }
-    core::sort_desc_i64(sorted[..], n);
+    opt_packing_core::sort_desc_i64(sorted[..], n);
     var out = PackResult { ok: true, rc: 0, total_load: total, .. };
     for i in 0..n {
         let w = sorted[i];

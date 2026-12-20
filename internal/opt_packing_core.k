@@ -1,4 +1,4 @@
-namespace core;
+namespace opt_packing_core;
 
 import std;
 
