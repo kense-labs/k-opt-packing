@@ -10,5 +10,10 @@ fn main() {
     let bad = opt_packing::pack(big[..], 10);
     assert(!bad.ok && bad.rc == 2);
     assert(opt_packing::packing_diagnostic(bad.rc) == "item size invalid or exceeds bin capacity");
+
+    let b1 = opt_packing::pack(items[..], 0);
+    assert(!b1.ok && b1.rc == 1);
+    assert(opt_packing::packing_diagnostic(0) == "ok");
+    assert(opt_packing::packing_diagnostic(1) == "invalid item count or bin capacity");
     print("E2E OK");
 }

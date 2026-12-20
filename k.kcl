@@ -1,6 +1,6 @@
 package {
     name = "opt_packing"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1671 K 装箱规划 (科学计算与智能 / 优化与决策)"
